@@ -85,16 +85,9 @@ I like building projects that take messy data through a full workflow: cleaning,
 - Additional academic and applied projects being cleaned and published one by one
 
 ## Certifications
-
-- Databricks Certified Data Analyst Associate
+- Databricks Certified Data Analyst Associate       
 - AWS Certified Data Engineer Associate
 
-## GitHub Snapshot
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Achintya-data&layout=compact&langs_count=6&hide=jupyter%20notebook,html,tex&hide_border=true" alt="Top languages" />
-</p>
-
-## Connect
+## Socials
 
 - [LinkedIn](https://www.linkedin.com/in/achintya-/)
