@@ -26,7 +26,7 @@ I like building projects that take messy data through a full workflow: cleaning,
 - M.S. in Data Science, Stevens Institute of Technology, 2024-2026
 - GPA: 4.0/4.0
 - Presidential Merit Scholarship
-- Teaching Assistant for Time Series Analysis
+- Graduate Teaching Assistant for Mathematical Department
 
 ## Current Focus
 
